@@ -1,0 +1,52 @@
+/* Define o fundo da página */
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Define o estilo geral dos quadrados */
+div {
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+    margin: 15px;
+    color: white;
+    font-size: 18px;
+    line-height: 150px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Cada quadrado com uma cor diferente */
+.Quadrado1 {
+    background-color: red;
+}
+
+.Quadrado2 {
+    background-color: rgb(8, 0, 255);
+}
+
+.Quadrado3 {
+    background-color: green;
+}
+
+.Quadrado4 {
+    background-color: orange;
+}
+
+/* Botão */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(110, 0, 110);
+}
